@@ -4,7 +4,7 @@
 
 ## 相关开源项目
 
-| 项目 | GitHub 仓库 | 核心功能/定位 |
+| 项目 | GitHub 仓库 |
 | :--- | :--- | :--- |
 | **雹 (Hail)** | [aistra0528/Hail](https://github.com/aistra0528/Hail) |
 | **Shizuku** | [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) |
